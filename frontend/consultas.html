@@ -1,0 +1,360 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Consultas | La Buena Tierra</title>
+
+    <link rel="stylesheet" href="consultas.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- ENCABEZADO -->
+
+<header class="encabezado">
+
+    <div class="menu">
+
+        <a href="index.html" class="logo">
+
+            <img class="imagen-drive"
+                 data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143626/la_buena_tierra_logo.jpg"
+                 alt="La Buena Tierra">
+
+        </a>
+
+        <nav>
+
+            <a href="index.html">Inicio</a>
+
+            <a href="promociones.html">Promociones</a>
+
+            <a href="consultas.html">Consultas</a>
+
+            <a href="catalogo.html" class="boton-verde">
+                Ver productos
+            </a>
+
+            <a href="carrito.html" class="icono-carrito">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span id="contadorCarrito">0</span>
+
+            </a>
+
+            <a href="acceso.html" aria-label="Mi cuenta">
+
+                <i class="fa-regular fa-user"></i>
+
+            </a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+<!-- CONTENIDO PRINCIPAL -->
+
+<main class="contenedor">
+
+    <section class="titulo">
+
+        <h1>Centro de Soporte al Cliente</h1>
+
+        <p>
+            Comunícate con nosotros para resolver tus dudas,
+            <br>
+            gestionar devoluciones o registrar alguna queja.
+        </p>
+
+    </section>
+
+    <div class="distribucion">
+
+        <!-- INFORMACION DE CONTACTO -->
+
+        <div class="columna-contacto">
+
+            <section class="tarjeta-contacto">
+
+                <div class="icono-soporte">
+
+                    <i class="fa-solid fa-headset"></i>
+
+                </div>
+
+                <h2>Llámanos directamente</h2>
+
+                <p class="descripcion-contacto">
+
+                    Nuestro equipo de soporte está disponible
+                    para atenderte a la brevedad posible.
+
+                </p>
+
+                <a href="tel:+51978576940"
+                   class="telefono">
+
+                    978576940
+
+                </a>
+
+                <div class="separador"></div>
+
+                <div class="datos-contacto">
+
+                    <div class="dato">
+
+                        <i class="fa-solid fa-envelope"></i>
+
+                        <a href="mailto:labuenatierra@gmail.com">
+
+                            labuenatierra@gmail.com
+
+                        </a>
+
+                    </div>
+
+                    <div class="dato">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        <span>
+                            Av. paradero de las combis - Pacora
+                        </span>
+
+                    </div>
+
+                    <div class="dato">
+
+                        <i class="fa-solid fa-clock"></i>
+
+                        <span>
+                            Lunes a Sábado, 8:00 am - 6:00 pm
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- WHATSAPP DIRECTO AL GERENTE -->
+
+            <section class="contacto-whatsapp">
+
+                <a href="https://wa.me/51978576940"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="circulo-whatsapp"
+                   aria-label="Conversar con el gerente por WhatsApp">
+
+                    <i class="fa-brands fa-whatsapp"></i>
+
+                </a>
+
+                <h3>Conversa con nuestro gerente</h3>
+
+                <p>
+                    Atención directa mediante WhatsApp.
+                </p>
+
+                <span>978 576 940</span>
+
+            </section>
+
+        </div>
+
+        <!-- FORMULARIO DE CONSULTAS -->
+
+        <section class="tarjeta-formulario">
+
+            <h2>Envíanos un mensaje</h2>
+
+            <p class="descripcion-formulario">
+
+                Llene este formulario y comuníquese
+                directamente con nosotros por WhatsApp.
+
+            </p>
+
+            <form id="formularioConsultas">
+
+                <div class="campo">
+
+                    <input type="text"
+                           id="nombres"
+                           placeholder="Nombre completo"
+                           aria-label="Nombre completo"
+                           maxlength="80"
+                           autocomplete="given-name"
+                           required>
+
+                </div>
+
+                <div class="campo">
+
+                    <input type="text"
+                           id="apellidos"
+                           placeholder="Apellidos"
+                           aria-label="Apellidos"
+                           maxlength="80"
+                           autocomplete="family-name"
+                           required>
+
+                </div>
+
+                <div class="campo">
+
+                    <input type="tel"
+                           id="telefono"
+                           placeholder="Teléfono (Ej: 987654321)"
+                           aria-label="Teléfono"
+                           maxlength="9"
+                           pattern="9[0-9]{8}"
+                           inputmode="numeric"
+                           autocomplete="tel-national"
+                           required>
+
+                </div>
+
+                <div class="campo">
+
+                    <select id="motivo"
+                            aria-label="Motivo del mensaje"
+                            required>
+
+                        <option value="" disabled selected>
+
+                            Seleccione el motivo de su mensaje
+
+                        </option>
+
+                        <option value="Consulta de productos">
+
+                            Consulta de productos
+
+                        </option>
+
+                        <option value="Consulta de precios">
+
+                            Consulta de precios
+
+                        </option>
+
+                        <option value="Consulta de pedidos">
+
+                            Consulta de pedidos
+
+                        </option>
+
+                        <option value="Asesoría agrícola">
+
+                            Asesoría agrícola
+
+                        </option>
+
+                        <option value="Devolución de productos">
+
+                            Devolución de productos
+
+                        </option>
+
+                        <option value="Quejas y reclamos">
+
+                            Quejas y reclamos
+
+                        </option>
+
+                        <option value="Envíos por encomienda">
+
+                            Envíos por encomienda
+
+                        </option>
+
+                        <option value="Otros">
+
+                            Otros
+
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="campo">
+
+                    <textarea id="mensaje"
+                              placeholder="Asunto o detalle de su solicitud"
+                              aria-label="Detalle de su solicitud"
+                              maxlength="1500"
+                              required></textarea>
+
+                </div>
+
+                <button type="submit"
+                        class="boton-enviar">
+
+                    Enviar mensaje
+
+                    <i class="fa-solid fa-paper-plane"></i>
+
+                </button>
+
+                <p id="estadoMensaje"
+                   role="status"></p>
+
+                <div class="aviso-whatsapp">
+
+                    <i class="fa-brands fa-whatsapp"></i>
+
+                    Tu mensaje se abrirá en WhatsApp
+                    para que puedas enviarlo al gerente.
+
+                </div>
+
+            </form>
+
+        </section>
+
+    </div>
+
+</main>
+
+<!-- PIE DE PAGINA -->
+
+<footer>
+
+    <p>
+        Corporación Agrícola La Buena Tierra
+    </p>
+
+    <span>
+        Todos los derechos reservados.
+    </span>
+
+</footer>
+
+<script src="imagenes-drive.js"></script>
+
+<script src="consultas.js"></script>
+
+</body>
+
+</html>

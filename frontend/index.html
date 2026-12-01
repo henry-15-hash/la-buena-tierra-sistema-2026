@@ -1,0 +1,422 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#2D6B3F">
+  <title>Corporación Agrícola La Buena Tierra</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+  <script src="acceso.js"></script>
+  
+</head>
+
+<body>
+
+  <!-- ENCABEZADO -->
+  <header class="header">
+    <div class="contenedor barra">
+
+      <a href="#inicio" class="marca">
+        <img class="imagen-drive logo"
+             data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143626/la_buena_tierra_logo.jpg"
+             alt="Corporación Agrícola La Buena Tierra">
+        <span class="logo-alternativo">La Buena Tierra</span>
+      </a>
+
+      <button class="menu-movil" id="menuMovil"
+              type="button" aria-label="Abrir menú"
+              aria-expanded="false">☰</button>
+
+      <nav class="navegacion" id="navegacion">
+        <a href="#inicio">Inicio</a>
+        <a href="#promociones">Promociones</a>
+        <a href="#consultas">Consultas</a>
+        <a href="#productos" class="boton boton-nav">Ver productos</a>
+       
+      </nav>
+
+      <div class="acciones-header">
+        <button class="icono-boton carrito-icono"
+                id="abrirCarrito" type="button"
+                aria-label="Abrir carrito">
+          🛒 <span class="contador" id="contadorCarrito">0</span>
+        </button>
+
+        <button class="icono-boton" id="abrirUsuario"
+                type="button" aria-label="Cuenta de usuario">
+          <svg width="23" height="23" viewBox="0 0 24 24"
+               fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="12" cy="7" r="4"/>
+            <path d="M4 21v-2a8 8 0 0 1 16 0v2H4Z"/>
+          </svg>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- SECCIÓN PRINCIPAL -->
+    <section id="inicio" class="hero">
+      <div class="contenedor hero-grid">
+
+        <div class="hero-texto">
+          <h1>Productos de<br>Calidad</h1>
+
+          <p>
+            Encuentra productos y soluciones para el cuidado,
+            protección y desarrollo de tus cultivos.
+          </p>
+
+          <a href="#productos" class="boton boton-principal">
+            Comprar ahora <span>➜</span>
+          </a>
+        </div>
+
+        <div class="hero-visual">
+          <img class="imagen-drive imagen-hero"
+               data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143656/Fachada_de_La_Buena_Tierra_1.png"
+               alt="Cultivos agrícolas de La Buena Tierra">
+
+          <div class="tarjeta-flotante">
+            <div class="circulo-planta">🌱</div>
+            <div>
+              <strong>La Buena Tierra</strong>
+              <small>Productos para el sector agrícola</small>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- BENEFICIOS -->
+    <section class="beneficios">
+      <div class="contenedor beneficios-grid">
+
+        <article class="beneficio">
+          <span class="beneficio-icono">✈</span>
+          <div>
+            <h3>Envío gratuito a nivel mundial</h3>
+            <p>En pedido superior a $150</p>
+          </div>
+        </article>
+
+        <article class="beneficio">
+          <span class="beneficio-icono">▣</span>
+          <div>
+            <h3>Contrarreembolso</h3>
+            <p>100% garantía de devolución de dinero</p>
+          </div>
+        </article>
+
+        <article class="beneficio">
+          <span class="beneficio-icono">🎁</span>
+          <div>
+            <h3>Tarjeta regalo especial</h3>
+            <p>Ofrece bonos especiales con regalo</p>
+          </div>
+        </article>
+
+        <article class="beneficio">
+          <span class="beneficio-icono">♧</span>
+          <div>
+            <h3>Servicio al cliente 24/7</h3>
+            <p>Llámenos 24/7 al 978576940</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- EMPRESAS -->
+    
+<!-- EMPRESAS -->
+<section class="seccion empresas" id="empresas">
+  <div class="contenedor">
+
+    <div class="cabecera-seccion">
+      <div>
+        <span class="etiqueta">EMPRESAS</span>
+        <h2>Trabajamos con estas<br>empresas</h2>
+      </div>
+      <p>
+        Conoce algunas de las empresas relacionadas con
+        nuestras actividades y servicios.
+      </p>
+    </div>
+
+    <div class="empresas-grid">
+
+      <article class="empresa-card">
+        <h3>Corporación Agrícola Coragro</h3>
+        <button class="ver-mas-empresa"
+                data-empresa="coragro" type="button">
+          Ver más ➜
+        </button>
+      </article>
+
+      <article class="empresa-card">
+        <h3>El Buen Campesino</h3>
+        <button class="ver-mas-empresa"
+                data-empresa="campesino" type="button">
+          Ver más ➜
+        </button>
+      </article>
+
+      <article class="empresa-card">
+        <h3>El Buen Sembrador</h3>
+        <button class="ver-mas-empresa"
+                data-empresa="sembrador" type="button">
+          Ver más ➜
+        </button>
+      </article>
+
+    </div>
+
+    <!-- INFORMACIÓN DESPLEGABLE -->
+    <div class="detalle-empresa" id="detalleEmpresa" hidden>
+      <img id="imagenEmpresa" alt="Imagen de la empresa">
+
+      <div class="detalle-empresa-texto">
+        <button id="cerrarEmpresa" class="cerrar-empresa"
+                type="button" aria-label="Cerrar información">✕</button>
+        <h3 id="tituloEmpresa"></h3>
+        <p id="descripcionEmpresa"></p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+    <!-- REGALOS -->
+    <section id="regalos" class="seccion regalos">
+      <div class="contenedor">
+
+        <div class="cabecera-seccion">
+          <div>
+            <span class="etiqueta">REGALOS PARA NUESTROS CLIENTES</span>
+            <h2>Regalos para clientes</h2>
+          </div>
+          <p>
+            Consulta los regalos disponibles y conoce las
+            próximas opciones para nuestros clientes.
+          </p>
+        </div>
+
+        <div class="pestanas">
+          <button class="pestana activa" data-filtro="disponibles">
+            Disponibles
+          </button>
+          <button class="pestana" data-filtro="proximos">
+            Próximos
+          </button>
+          <button class="pestana" data-filtro="todos">
+            Más regalos
+          </button>
+        </div>
+
+        <div class="tarjetas-grid" id="listaRegalos">
+
+          <article class="producto-card" data-estado="disponibles">
+            <div class="producto-imagen">
+              <img class="imagen-drive" data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143523/baso_de_medicion.jpg"
+                   alt="Vaso de medición">
+            </div>
+            <div class="estrellas">★★★★<span>☆</span></div>
+            <h3>Vaso de medición</h3>
+          </article>
+
+          <article class="producto-card" data-estado="disponibles">
+            <div class="producto-imagen">
+              <img class="imagen-drive" data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143628/palana3.jpg"
+                   alt="Palana">
+            </div>
+            <div class="estrellas">★★★<span>☆☆</span></div>
+            <h3>Palana</h3>
+          </article>
+
+          <article class="producto-card" data-estado="disponibles">
+            <div class="producto-imagen">
+              <img class="imagen-drive" data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143618/gorras.jpg"
+                   alt="Gorra de agricultor">
+            </div>
+            <div class="estrellas">★★★★★</div>
+            <h3>Gorra de Agricultor</h3>
+          </article>
+
+          <article class="producto-card" data-estado="disponibles">
+            <div class="producto-imagen">
+              <img class="imagen-drive" data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143618/guante2.jpg"
+                   alt="Guantes de agricultor">
+            </div>
+            <div class="estrellas">★★★★<span>☆</span></div>
+            <h3>Guantes de Agricultor</h3>
+          </article>
+
+        </div>
+
+        <p id="mensajeRegalos" class="mensaje-vacio" hidden>
+          Próximamente tendremos nuevos regalos.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- CATÁLOGO AGRÍCOLA -->
+    <section id="productos" class="catalogo">
+      <div class="catalogo-grid">
+
+        <article class="catalogo-item catalogo-pequeno">
+          <img class="imagen-drive" data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143528/Activa_pluss.jpg"
+               alt="BYGFO Potasio K50">
+        </article>
+
+        <article class="catalogo-item catalogo-grande">
+          <img class="imagen-drive" data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143528/Activa_pluss.jpg"
+               alt="Catálogo de nutrientes agrícolas">
+        </article>
+
+        <article class="catalogo-item catalogo-pequeno">
+          <img class="imagen-drive" data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143632/nutrientes.jpg"
+               alt="BYGFO Activa Plus">
+        </article>
+
+        <article class="catalogo-item catalogo-inferior">
+          <img class="imagen-drive" data-drive="https://drive.google.com/file/d/1ABPIBb_uW9Xdl34oZsQxEzYIbiInyCgW/view?usp=sharing"
+               alt="Bygfolan Fósforo">
+        </article>
+
+        <article class="catalogo-item catalogo-inferior">
+          <img class="imagen-drive" data-drive="https://drive.google.com/file/d/1WaL7bbRQ9pXUzFZuCu6hLA6qH00OB8UQ/view?usp=sharing"
+               alt="BYGFO Doble">
+        </article>
+
+      </div>
+    </section>
+
+    <!-- RESULTADOS -->
+    <section id="resultados" class="seccion resultados">
+      <div class="contenedor">
+
+        <div class="cabecera-seccion">
+          <div>
+            <span class="etiqueta">RESULTADOS</span>
+            <h2>Resultados de Nuestros<br>productos</h2>
+          </div>
+          <p>
+            Conoce algunos resultados relacionados con
+            diferentes cultivos y aplicaciones agrícolas.
+          </p>
+        </div>
+
+        <div class="tarjetas-grid resultados-grid">
+
+          <article class="producto-card">
+            <div class="resultado-imagen">
+              <img class="imagen-drive" data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143617/frejol.jpg"
+                   alt="Cultivo de frejol">
+            </div>
+            <div class="estrellas">★★★★<span>☆</span></div>
+            <h3>Cultivo de Frejol</h3>
+          </article>
+
+          <article class="producto-card">
+            <div class="resultado-imagen">
+              <img class="imagen-drive" data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143547/arroz.jpg"
+                   alt="Cultivo de arroz">
+            </div>
+            <div class="estrellas">★★★<span>☆☆</span></div>
+            <h3>Cultivo de Arroz</h3>
+          </article>
+
+          <article class="producto-card">
+            <div class="resultado-imagen">
+              <img class="imagen-drive" data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143534/Activa_cultivo.jpg"
+                   alt="Cultivo con bioestimulante">
+            </div>
+            <div class="estrellas">★★★★★</div>
+            <h3>Cultivo con Biestimulante</h3>
+          </article>
+
+          <article class="producto-card">
+            <div class="resultado-imagen">
+              <img class="imagen-drive" data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143621/Fumigaci%C3%B3n_con_dron.jpg"
+                   alt="Cultivo en etapa de formación">
+            </div>
+            <div class="estrellas">★★★★<span>☆</span></div>
+            <h3>Fumigación con Dron</h3>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="footer" id="contacto">
+    <div class="contenedor footer-grid">
+
+      <div class="contacto">
+        <h3>INFORMACIÓN DE CONTACTO</h3>
+        <p>📍 Dirección: Av. paradero de los combis - Pacora</p>
+        <p>☎ Teléfono: 978576940</p>
+        <p>▣ Fax: 55555300</p>
+        <p>✉ Email: labuenatiera@gmail.com</p>
+
+        <div class="redes">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Twitter">𝕏</a>
+          <a href="#" aria-label="YouTube">▶</a>
+          <a href="#" aria-label="Pinterest">p</a>
+          <a href="#" aria-label="Instagram">◎</a>
+        </div>
+      </div>
+
+      <div class="footer-marca">
+        <img class="imagen-drive logo-footer"
+             data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143626/la_buena_tierra_logo.jpg"
+             alt="Corporación Agrícola La Buena Tierra">
+        <strong class="logo-alternativo">La Buena Tierra</strong>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- CARRITO FLOTANTE -->
+  <button class="carrito-flotante" id="carritoFlotante"
+          type="button">
+    🛒 Carrito
+    <span id="contadorFlotante">0</span>
+  </button>
+
+  <!-- PANEL DE CARRITO -->
+  <div class="modal-fondo" id="fondoModal" hidden></div>
+
+  <aside class="panel-carrito" id="panelCarrito"
+         aria-label="Carrito de compras" aria-hidden="true">
+    <div class="panel-cabecera">
+      <h2>Mi carrito</h2>
+      <button id="cerrarCarrito" type="button">✕</button>
+    </div>
+    <p class="panel-mensaje">
+      Todavía no has agregado productos a tu carrito.
+    </p>
+    <button class="boton" id="continuarComprando">
+      Ver productos
+    </button>
+  </aside>
+
+</body>
+</html>

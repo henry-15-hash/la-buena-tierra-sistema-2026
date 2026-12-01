@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mi carrito | La Buena Tierra</title>
+
+    <link rel="stylesheet" href="carrito.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="encabezado">
+
+        <div class="contenedor-menu">
+
+            <a href="index.html" class="logo">
+                <img id="logoPrincipal"
+                     class="imagen-drive"
+                     data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143626/la_buena_tierra_logo.jpg"
+                     alt="Corporación Agrícola La Buena Tierra">
+            </a>
+
+            <nav class="navegacion">
+
+                <a href="index.html">Inicio</a>
+
+                <a href="promociones.html">Promociones</a>
+
+                <a href="consultas.html">Consultas</a>
+
+                <a href="catalogo.html" class="boton-productos">
+                    Ver productos
+                </a>
+
+                <a href="carrito.html" class="icono-carrito">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span id="contadorCarrito">0</span>
+                </a>
+
+                <a href="acceso.html" class="icono-usuario">
+                    <i class="fa-regular fa-user"></i>
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    <main class="contenedor-principal">
+
+        <section class="titulo-carrito">
+
+            <span class="etiqueta">TU COMPRA</span>
+
+            <h1>Mi carrito</h1>
+
+            <p>Selecciona los productos que deseas comprar.</p>
+
+        </section>
+
+        <div class="distribucion-carrito">
+
+            <section class="productos-carrito">
+
+                <div class="barra-seleccion">
+
+                    <label>
+                        <input type="checkbox"
+                               id="seleccionarTodos">
+                        Seleccionar todos
+                    </label>
+
+                    <a href="catalogo.html">
+                        Seguir comprando
+                    </a>
+
+                </div>
+
+                <div id="listaCarrito"></div>
+
+                <div id="carritoVacio"
+                     class="carrito-vacio"
+                     hidden>
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                    <h2>Tu carrito está vacío</h2>
+
+                    <p>Agrega productos para comenzar tu compra.</p>
+
+                    <a href="catalogo.html"
+                       class="boton-volver">
+                        Ver productos
+                    </a>
+
+                </div>
+
+            </section>
+
+            <aside class="resumen-compra">
+
+                <h2>Resumen de compra</h2>
+
+                <div class="fila-resumen">
+
+                    <span>Productos seleccionados</span>
+
+                    <span id="cantidadSeleccionada">0</span>
+
+                </div>
+
+                <hr>
+
+                <div class="fila-total">
+
+                    <strong>Total</strong>
+
+                    <strong id="totalCompra">S/ 0.00</strong>
+
+                </div>
+
+                <button id="continuarCompra"
+                        class="boton-continuar"
+                        disabled>
+
+                    Continuar compra (0)
+
+                </button>
+
+                <p class="nota">
+                    El importe final se confirma al realizar el pedido.
+                </p>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <script src="imagenes-drive.js"></script>
+    <script src="carrito.js"></script>
+
+</body>
+</html>

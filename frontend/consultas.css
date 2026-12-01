@@ -1,0 +1,866 @@
+
+/* ==========================================
+   LA BUENA TIERRA - CENTRO DE SOPORTE
+========================================== */
+
+:root {
+
+    --verde: #2b663c;
+
+    --verde-oscuro: #21512e;
+
+    --amarillo: #ffb51b;
+
+    --fondo: #f6f3ee;
+
+    --blanco: #ffffff;
+
+    --texto: #19231c;
+
+    --gris: #68786e;
+
+    --borde: #dce3dd;
+
+    --whatsapp: #25d366;
+
+}
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+body {
+
+    font-family: "Poppins", sans-serif;
+
+    background: var(--fondo);
+
+    color: var(--texto);
+
+    min-height: 100vh;
+
+}
+
+a {
+
+    color: inherit;
+
+    text-decoration: none;
+
+}
+
+input,
+select,
+textarea,
+button {
+
+    font-family: inherit;
+
+}
+
+/* ==========================================
+   ENCABEZADO
+========================================== */
+
+.encabezado {
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 100;
+
+    background: var(--fondo);
+
+    border-bottom: 1px solid #e5e5df;
+
+}
+
+.menu {
+
+    max-width: 1450px;
+
+    min-height: 95px;
+
+    margin: auto;
+
+    padding: 15px 30px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 25px;
+
+}
+
+.logo img {
+
+    width: 165px;
+
+    height: 65px;
+
+    object-fit: contain;
+
+}
+
+nav {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 28px;
+
+    font-size: 15px;
+
+    font-weight: 500;
+
+}
+
+nav a:hover {
+
+    color: var(--verde);
+
+}
+
+.boton-verde {
+
+    background: var(--verde);
+
+    color: white !important;
+
+    padding: 17px 25px;
+
+    border-radius: 12px;
+
+    font-weight: 600;
+
+}
+
+.boton-verde:hover {
+
+    background: var(--verde-oscuro);
+
+}
+
+.icono-carrito {
+
+    position: relative;
+
+    font-size: 21px;
+
+}
+
+#contadorCarrito {
+
+    position: absolute;
+
+    top: -10px;
+
+    right: -12px;
+
+    background: var(--verde);
+
+    color: white;
+
+    min-width: 20px;
+
+    padding: 2px 5px;
+
+    font-size: 11px;
+
+    border-radius: 50px;
+
+    text-align: center;
+
+}
+
+/* ==========================================
+   TITULO PRINCIPAL
+========================================== */
+
+.contenedor {
+
+    max-width: 1300px;
+
+    margin: auto;
+
+    padding: 35px 25px 80px;
+
+}
+
+.titulo {
+
+    text-align: center;
+
+    margin-bottom: 45px;
+
+}
+
+.titulo h1 {
+
+    font-size: 43px;
+
+    font-weight: 800;
+
+    letter-spacing: -1px;
+
+    color: var(--texto);
+
+}
+
+.titulo p {
+
+    color: var(--gris);
+
+    font-size: 16px;
+
+    line-height: 1.8;
+
+    margin-top: 30px;
+
+}
+
+/* ==========================================
+   DISTRIBUCION DE TARJETAS
+========================================== */
+
+.distribucion {
+
+    display: grid;
+
+    grid-template-columns: minmax(0, 0.85fr)
+                           minmax(0, 1.25fr);
+
+    gap: 38px;
+
+    align-items: start;
+
+}
+
+/* ==========================================
+   TARJETA VERDE
+========================================== */
+
+.tarjeta-contacto {
+
+    background: var(--verde-oscuro);
+
+    color: white;
+
+    border-radius: 28px;
+
+    padding: 40px 35px;
+
+    text-align: center;
+
+    box-shadow: 0 15px 40px rgba(0,0,0,0.06);
+
+}
+
+.icono-soporte {
+
+    width: 75px;
+
+    height: 75px;
+
+    margin: 0 auto 25px;
+
+    background: rgba(255,255,255,0.10);
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+}
+
+.icono-soporte i {
+
+    color: var(--amarillo);
+
+    font-size: 32px;
+
+}
+
+.tarjeta-contacto h2 {
+
+    font-size: 23px;
+
+    font-weight: 700;
+
+    margin-bottom: 15px;
+
+}
+
+.descripcion-contacto {
+
+    font-size: 14px;
+
+    line-height: 1.8;
+
+    color: #e0ebe2;
+
+}
+
+.telefono {
+
+    display: block;
+
+    color: var(--amarillo);
+
+    font-size: 38px;
+
+    font-weight: 800;
+
+    letter-spacing: 1px;
+
+    margin: 25px 0;
+
+}
+
+.telefono:hover {
+
+    color: #ffd469;
+
+}
+
+.separador {
+
+    height: 1px;
+
+    background: rgba(255,255,255,0.15);
+
+    margin: 30px 0;
+
+}
+
+.datos-contacto {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 20px;
+
+    text-align: left;
+
+}
+
+.dato {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+
+    overflow-wrap: anywhere;
+
+}
+
+.dato i {
+
+    color: var(--amarillo);
+
+    font-size: 18px;
+
+    width: 20px;
+
+    flex-shrink: 0;
+
+}
+
+/* ==========================================
+   WHATSAPP DIRECTO
+========================================== */
+
+.contacto-whatsapp {
+
+    text-align: center;
+
+    padding: 30px 15px;
+
+}
+
+.circulo-whatsapp {
+
+    width: 85px;
+
+    height: 85px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    margin: 0 auto 18px;
+
+    border-radius: 50%;
+
+    background: var(--whatsapp);
+
+    color: white;
+
+    box-shadow: 0 8px 25px rgba(37,211,102,0.30);
+
+    transition: transform 0.25s,
+                background 0.25s;
+
+}
+
+.circulo-whatsapp i {
+
+    font-size: 48px;
+
+}
+
+.circulo-whatsapp:hover {
+
+    background: #128c4a;
+
+    transform: translateY(-5px) scale(1.05);
+
+}
+
+.contacto-whatsapp h3 {
+
+    color: var(--verde);
+
+    font-size: 17px;
+
+    margin-bottom: 8px;
+
+}
+
+.contacto-whatsapp p {
+
+    font-size: 13px;
+
+    color: var(--gris);
+
+}
+
+.contacto-whatsapp span {
+
+    display: block;
+
+    color: var(--verde);
+
+    font-size: 17px;
+
+    font-weight: 600;
+
+    margin-top: 8px;
+
+}
+
+/* ==========================================
+   FORMULARIO
+========================================== */
+
+.tarjeta-formulario {
+
+    background: white;
+
+    border: 1px solid var(--borde);
+
+    border-radius: 28px;
+
+    padding: 40px;
+
+    box-shadow: 0 15px 40px rgba(0,0,0,0.05);
+
+}
+
+.tarjeta-formulario h2 {
+
+    font-size: 27px;
+
+    font-weight: 700;
+
+    margin-bottom: 12px;
+
+}
+
+.descripcion-formulario {
+
+    color: var(--gris);
+
+    font-size: 14px;
+
+    line-height: 1.7;
+
+    margin-bottom: 30px;
+
+}
+
+.campo {
+
+    margin-bottom: 20px;
+
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+
+    display: block;
+
+    width: 100%;
+
+    background: #fafafa;
+
+    border: 1px solid var(--borde);
+
+    border-radius: 12px;
+
+    padding: 17px 18px;
+
+    font-size: 14px;
+
+    color: var(--texto);
+
+    outline: none;
+
+    transition: 0.2s;
+
+}
+
+.campo input::placeholder,
+.campo textarea::placeholder {
+
+    color: #9ba5a0;
+
+}
+
+.campo select:invalid {
+
+    color: var(--gris);
+
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+
+    background: white;
+
+    border-color: var(--verde);
+
+    box-shadow: 0 0 0 3px rgba(43,102,60,0.08);
+
+}
+
+.campo textarea {
+
+    min-height: 135px;
+
+    resize: vertical;
+
+}
+
+.boton-enviar {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 12px;
+
+    width: 100%;
+
+    background: var(--verde);
+
+    color: white;
+
+    border: none;
+
+    border-radius: 12px;
+
+    padding: 18px;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+
+}
+
+.boton-enviar:hover {
+
+    background: var(--verde-oscuro);
+
+}
+
+.boton-enviar:active {
+
+    transform: scale(0.99);
+
+}
+
+#estadoMensaje {
+
+    text-align: center;
+
+    color: var(--verde);
+
+    font-size: 13px;
+
+    margin-top: 15px;
+
+    line-height: 1.7;
+
+}
+
+#estadoMensaje.error {
+
+    color: #b52d2d;
+
+}
+
+.aviso-whatsapp {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    font-size: 11px;
+
+    line-height: 1.6;
+
+    color: var(--gris);
+
+    margin-top: 20px;
+
+}
+
+.aviso-whatsapp i {
+
+    font-size: 21px;
+
+    color: #25a95b;
+
+}
+
+/* ==========================================
+   PIE DE PAGINA
+========================================== */
+
+footer {
+
+    background: white;
+
+    border-top: 3px solid var(--verde);
+
+    padding: 30px 20px;
+
+    text-align: center;
+
+}
+
+footer p {
+
+    color: var(--verde);
+
+    font-weight: 600;
+
+    font-size: 14px;
+
+}
+
+footer span {
+
+    color: var(--gris);
+
+    font-size: 12px;
+
+}
+
+/* ==========================================
+   RESPONSIVE - TABLETS
+========================================== */
+
+@media (max-width: 900px) {
+
+    .distribucion {
+
+        grid-template-columns: 1fr;
+
+        max-width: 650px;
+
+        margin: auto;
+
+        gap: 20px;
+
+    }
+
+    .menu {
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+    }
+
+    nav {
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+        gap: 20px;
+
+    }
+
+    .titulo h1 {
+
+        font-size: 34px;
+
+    }
+
+}
+
+/* ==========================================
+   RESPONSIVE - CELULARES
+========================================== */
+
+@media (max-width: 600px) {
+
+    .menu {
+
+        padding: 12px 15px;
+
+        gap: 12px;
+
+    }
+
+    .logo img {
+
+        width: 135px;
+
+        height: 50px;
+
+    }
+
+    nav {
+
+        font-size: 12px;
+
+        gap: 15px;
+
+    }
+
+    .boton-verde {
+
+        padding: 11px 15px;
+
+    }
+
+    .contenedor {
+
+        padding: 25px 15px 40px;
+
+    }
+
+    .titulo h1 {
+
+        font-size: 27px;
+
+        letter-spacing: -0.5px;
+
+    }
+
+    .titulo p {
+
+        font-size: 13px;
+
+        margin-top: 18px;
+
+    }
+
+    .titulo p br {
+
+        display: none;
+
+    }
+
+    .tarjeta-contacto {
+
+        padding: 30px 22px;
+
+        border-radius: 20px;
+
+    }
+
+    .tarjeta-formulario {
+
+        padding: 25px 20px;
+
+        border-radius: 20px;
+
+    }
+
+    .tarjeta-formulario h2 {
+
+        font-size: 23px;
+
+    }
+
+    .telefono {
+
+        font-size: 32px;
+
+    }
+
+    .campo input,
+    .campo select,
+    .campo textarea {
+
+        font-size: 16px;
+
+        padding: 15px;
+
+    }
+
+    .circulo-whatsapp {
+
+        width: 75px;
+
+        height: 75px;
+
+    }
+
+    .circulo-whatsapp i {
+
+        font-size: 42px;
+
+    }
+
+}

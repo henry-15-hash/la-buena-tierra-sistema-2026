@@ -1,0 +1,525 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Catálogo de Productos | La Buena Tierra</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="catalogo.css">
+
+    <script src="imagenes-drive.js" defer></script>
+    <script src="catalogo.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+
+    <header class="encabezado">
+        <div class="contenedor encabezado-contenido">
+
+            <a href="index.html" class="marca">
+                <img
+                    id="logoPrincipal"
+                    class="imagen-drive"
+                    data-drive="https://drive.google.com/file/d/1Kgxe47cS3bR8uiMOQs2XM74xiKuEQ6jX/view?usp=sharing"
+                    alt="Corporación Agrícola La Buena Tierra">
+            </a>
+
+            <nav class="navegacion" aria-label="Navegación principal">
+                <a href="index.html">Inicio</a>
+                <a href="promociones.html">Promociones</a>
+                <a href="consultas.html">Consultas</a>
+                <a href="catalogo.html" class="enlace-activo">
+                    Ver productos
+                </a>
+            </nav>
+
+            <div class="acciones-usuario">
+                <a  href="carrito.html"
+                   class="icono-accion"
+                   aria-label="Ver carrito">
+                    🛒
+                    <span id="contadorCarrito">0</span>
+                </a>
+
+                <a href="perfil.html"
+                   class="icono-accion"
+                   aria-label="Mi perfil">
+                    ♙
+                </a>
+            </div>
+
+        </div>
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+
+    <main class="contenedor contenido-principal" id="contenido">
+
+        <div class="bienvenida">
+            <h1>Catálogo de productos</h1>
+            <p id="saludoCliente">Bienvenido</p>
+        </div>
+
+
+        <!-- BUSCADOR + PRESENTACION + BOTON -->
+
+        <section class="panel-filtros"
+                 aria-label="Buscar y filtrar productos">
+
+            <div class="barra-catalogo">
+
+                <!-- BUSCADOR -->
+
+                <div class="campo-busqueda">
+                    <span aria-hidden="true">⌕</span>
+
+                    <input
+                        type="search"
+                        id="buscarProducto"
+                        placeholder="Buscar producto..."
+                        aria-label="Buscar producto">
+                </div>
+
+                <!-- PRESENTACION -->
+
+                <div class="grupo-filtro">
+                    <label for="filtroPresentacion">
+                        Presentación
+                    </label>
+
+                    <select id="filtroPresentacion">
+                        <option value="">Todas</option>
+                    </select>
+                </div>
+
+                <!-- APLICAR FILTROS -->
+
+                <button
+                    type="button"
+                    id="aplicarFiltros"
+                    class="boton-verde">
+                    Aplicar filtros
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- PRODUCTOS DESDE NEON -->
+
+        <section class="seccion-productos">
+
+            <div class="titulo-resultados">
+                <h2>Nuestros productos</h2>
+                <p id="totalProductos">Cargando productos...</p>
+            </div>
+
+            <p
+                id="mensajeCatalogo"
+                role="status"
+                aria-live="polite">
+            </p>
+
+            <div
+                class="cuadricula-productos"
+                id="listaProductos">
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ENLACES DE IMAGENES DE PRODUCTOS -->
+
+    <div id="imagenesProductos" hidden>
+
+        <img
+            data-producto="Aceite Agrícola"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143579/Botella_de_aceite_agr%C3%ADcola_Bygfolan_Oil.png"
+            alt="Aceite Agrícola">
+
+        <img
+            data-producto="Sinocloprid 350 SC"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143631/SINOCLOPRID-200-SL.jpg"
+            alt="Sinocloprid 350 SC">
+
+        <img
+            data-producto="Bygfolan Doble"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143660/fertilizante_20-20-20.jpg"
+            alt="Bygfolan Doble">
+
+        <img
+            data-producto="20-20-20"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143660/fertilizante_20-20-20.jpg"
+            alt="20-20-20">
+
+        <!-- IMAGEN DE UREA -->
+        <img
+            data-producto="Urea"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143645/urea.png"
+            alt="Urea">
+
+        <img
+            data-producto="Destructuro"
+             data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143596/destructor.png"
+            alt="Destructuro">
+
+
+        <img
+            data-producto="Cobijo"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143591/COBIJO_1L.png"
+            alt="Cobijo">
+
+        <img
+            data-producto="Private"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143541/Botella_agr%C3%ADcola_Private_350_SC.png"
+            alt="Private">
+
+        <img
+            data-producto="Talamina"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143593/Botella_de_herbicida_Talamina_720_SL.png"
+            alt="Talamina">
+
+        <img
+            data-producto="Nostoc"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143585/Botella_de_herbicida_NOSTOC_con_etiqueta_detallada.png"
+            alt="Nostoc">
+
+        <img
+            data-producto="Glofijmax"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143667/Glofijmax.png"
+            alt="Glofijmax">
+
+         <img
+            data-producto="Dhika"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143586/Botella_de_herbicida_DHIKA_blanca.png"
+            alt="Dhika">
+
+        <img
+            data-producto="Sellador 400 EC"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143649/Sellador_400_EC.jpg"
+            alt="Sellador 400 EC">
+
+        <img
+            data-producto="Kohinor 350 SC"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143665/Kohinor_350_SC.webp"
+            alt="Kohinor 350 SC">
+
+         <img
+            data-producto="Minero"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143666/Minero.webp"
+            alt="Minero">
+
+        <img
+            data-producto="Bygfolan Zinc"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143670/Botella_agr%C3%ADcola_BYGEOLAN_ZINC.png"
+            alt="Bygfolan Zinc">
+
+        <img
+            data-producto="Zeamax 4 SC"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143645/Zeamax_4_SC.png"
+            alt="Zeamax 4 SC">
+
+        <img
+            data-producto="Activa Plus"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143634/Caja_de_Bioestimulante_Agroecol%C3%B3gico_BYGFO-ACTIVA.png"
+            alt="Activa Plus">
+
+
+        <img
+            data-producto="Rondom 48 SL"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143561/Botella_agr%C3%ADcola_Rondomor_48_SL.png"
+            alt="Rondom 48 SL">
+
+
+         <img
+            data-producto="Lancer"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143620/Lancer.jpg"
+            alt="Lancer">
+
+        <img
+            data-producto="Alfa Kling 10 EC"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143551/alfakling.png"
+            alt="Alfa Kling 10 EC">
+
+
+        <img
+            data-producto="SuperAct"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143667/SuperAct.webp"
+            alt="SuperAct">
+
+        <img
+            data-producto="Sulfato"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143638/Sulfato.png"
+            alt="Sulfato">
+
+        <img
+            data-producto="Fósforo"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143608/Fosforo_de_amonio.jpg"
+            alt="Fósforo">
+
+        <img
+            data-producto="Hermbiamina"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143664/Hermbiamina.webp"
+            alt="Hermbiamina">
+
+        <img
+            data-producto="Nitrógeno"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143620/Etiqueta_Bygfolan_NITR%C3%93GENO_con_frutas_frescas.png"
+            alt="Nitrógeno">
+
+        <img
+            data-producto="Pakatan"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143667/PAKATAN_500_FW.webp"
+            alt="Pakatan">
+
+        <img
+            data-producto="Tifón"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143584/Botella_de_pesticida_Tif%C3%B3n_4E.png"
+            alt="Tifón">
+
+        <img
+            data-producto="Semevin"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143642/semevin.jpg"
+            alt="Semevin">
+
+        <img
+            data-producto="Borey"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143646/Borey.webp"
+            alt="Borey">
+
+        <img
+            data-producto="Colam"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143557/Botella_agr%C3%ADcola_Colam_reutilizable.png"
+            alt="Colam">
+
+        <img
+            data-producto="Cymbaz 250 EC"
+            data-drive="https://drive.google.com/file/d/1fZtJj--83pFrBTyS2L4lOvvyeftnNewM/view?usp=sharing"
+            alt="Cymbaz 250 EC">
+
+        <img
+            data-producto="Fuego"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143661/fuego.webp"
+            alt="Fuego">
+
+        <img
+            data-producto="Coragen SC"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143658/Coragen_SC.png"
+            alt="Coragen SC">
+
+        <img
+            data-producto="Sunitazim"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143668/SUNTAZIM.webp"
+            alt="Sunitazim">
+
+        <img
+            data-producto="Biotac"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143526/Biotac.jpg"
+            alt="Biotac">
+
+        <img
+            data-producto="Cavalier"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143586/Cavalier_325SC_Producto.jpg"
+            alt="Cavalier">
+
+        <img
+            data-producto="Sulfaphenta"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143660/Botella_de_fertilizante_Coragro_SULFAPENTHA.png"
+            alt="Sulfaphenta">
+
+        <img
+            data-producto="Aminakling"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143645/Aminakling.png"
+            alt="Aminakling">
+
+        <img
+            data-producto="Circon"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143655/CIRCON_1L.png"
+            alt="Circon">
+
+        <img
+            data-producto="Raíz"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143665/Botella_Bygfolan_Ra%C3%ADz_con_etiqueta_agr%C3%ADcola_1.png"
+            alt="Raíz">
+
+        <img
+            data-producto="Combi PK"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143661/Botella_Coragro_Bygfo_Combi_PK.png"
+            alt="Combi PK">
+
+         <img
+            data-producto="FosfoZinc"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143611/Botella_FOSFO-ZING_de_Coragro.png"
+            alt="FosfoZinc">
+
+        <img
+            data-producto="Glifomax"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143666/Glifomax.png"
+            alt="Glifomax">
+
+        <img
+            data-producto="Imaxi 350 SC"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143666/Imaxi_350_SC.png"
+            alt="Imaxi 350 SC">
+
+         <img
+            data-producto="Vayego 200 SC"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143637/VAYEGO_200_SC_X_1_L.jpg"
+            alt="Vayego 200 SC">
+
+
+        <img
+            data-producto="Centurion"
+            data-drive="https://res.cloudinary.com/iayra63j/image/upload/v1796143591/Centurion.jpg"
+            alt="Centurion">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </div>
+
+
+    <!-- MODAL DEL PRODUCTO -->
+
+    <div
+        class="modal"
+        id="modalProducto"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="tituloModal"
+        hidden>
+
+        <div class="modal-contenido">
+
+            <button
+                type="button"
+                id="cerrarModal"
+                class="cerrar-modal"
+                aria-label="Cerrar información">
+                &times;
+            </button>
+
+            <div class="modal-imagen">
+
+                <img
+                    id="imagenModal"
+                    alt="Imagen del producto">
+
+                <button
+                    type="button"
+                    id="ampliarImagen"
+                    class="boton-lupa"
+                    aria-label="Ampliar imagen">
+                    🔍
+                </button>
+
+            </div>
+
+            <div class="modal-informacion">
+
+                <h2 id="tituloModal"></h2>
+                <p id="categoriaModal"></p>
+                <p id="presentacionModal"></p>
+                <p id="descripcionModal"></p>
+                <p id="precioModal"></p>
+                <p id="stockModal"></p>
+
+                <button
+                    type="button"
+                    id="agregarCarrito"
+                    class="boton-verde">
+                    Agregar al carrito
+                </button>
+
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- VISOR DE IMAGEN AMPLIADA -->
+
+    <div
+        class="visor-imagen"
+        id="visorImagen"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Imagen ampliada del producto"
+        hidden>
+
+        <button
+            type="button"
+            id="cerrarVisor"
+            aria-label="Cerrar imagen ampliada">
+            &times;
+        </button>
+
+        <img
+            id="imagenAmpliada"
+            alt="Vista completa del producto">
+
+    </div>
+
+
+    <!-- PIE DE PAGINA -->
+
+    <footer class="pie-pagina">
+
+        <div class="contenedor pie-contenido">
+
+            <div class="informacion-contacto">
+
+                <h3>INFORMACIÓN DE CONTACTO</h3>
+
+                <p>📍 Dirección: Av. paradero de los combis - Pacora</p>
+                <p>📞 Teléfono: 978576940</p>
+                <p>📠 Fax: 55555300</p>
+                <p>✉ Email: labuenatiera@gmail.com</p>
+
+                <div class="redes-sociales">
+                    <span>Facebook</span>
+                    <span>Instagram</span>
+                    <span>YouTube</span>
+                </div>
+
+            </div>
+
+            <div class="logo-pie">
+                <img
+                    class="imagen-drive"
+                    data-drive="https://drive.google.com/file/d/1Kgxe47cS3bR8uiMOQs2XM74xiKuEQ6jX/view?usp=sharing"
+                    alt="Corporación Agrícola La Buena Tierra">
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

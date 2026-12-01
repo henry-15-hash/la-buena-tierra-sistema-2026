@@ -1,0 +1,631 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Métodos de pago | La Buena Tierra</title>
+
+    <link rel="stylesheet" href="metodo-pago.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+<header class="encabezado">
+
+    <div class="menu">
+
+        <a href="index.html" class="logo">
+
+            <img class="imagen-drive"
+                 data-drive="https://drive.google.com/file/d/1Kgxe47cS3bR8uiMOQs2XM74xiKuEQ6jX/view?usp=sharing"
+                 alt="La Buena Tierra">
+
+        </a>
+
+        <nav>
+
+            <a href="index.html">Inicio</a>
+
+            <a href="promociones.html">Promociones</a>
+
+            <a href="consultas.html">Consultas</a>
+
+            <a href="catalogo.html" class="boton-verde">
+                Ver productos
+            </a>
+
+            <a href="carrito.html" class="icono-carrito">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span id="contadorCarrito">0</span>
+
+            </a>
+
+            <a href="acceso.html">
+
+                <i class="fa-regular fa-user"></i>
+
+            </a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+<main class="contenedor" id="pantallaPago">
+
+    <div class="titulo">
+
+        <h1>
+            <i class="fa-solid fa-credit-card"></i>
+            Selecciona tu Método de Pago
+        </h1>
+
+        <p>
+            Selecciona tu método de pago y adjunta tu comprobante.
+        </p>
+
+        <p class="aviso-demo">
+            Demostración académica. No realices transferencias reales.
+        </p>
+
+    </div>
+
+    <div class="distribucion">
+
+        <section class="panel-pagos">
+
+            <!-- YAPE -->
+
+            <div class="metodo activo">
+
+                <label class="cabecera-metodo">
+
+                    <input type="radio"
+                           name="metodo"
+                           value="Yape"
+                           checked>
+
+                    <img class="imagen-drive marca"
+                         data-drive="https://drive.google.com/file/d/1q_xh2qNsbkYX2h-gT1F2PcNH0yb2xzOE/view?usp=sharing"
+                         alt="Yape">
+
+                    <strong>Pago con Yape</strong>
+
+                </label>
+
+                <div class="contenido-metodo">
+
+                    <div class="datos-pago">
+
+                        <h3>Yape</h3>
+
+                        <div class="qr">
+
+                            <img class="imagen-drive"
+                                 data-drive="https://drive.google.com/file/d/1q_xh2qNsbkYX2h-gT1F2PcNH0yb2xzOE/view?usp=sharing"
+                                 alt="QR original de Yape">
+
+                        </div>
+
+                        <p>Número del propietario</p>
+
+                        <strong class="numero">
+                            978 576 940
+                        </strong>
+
+                        <p>Manuel Cordova Zuñiga</p>
+
+                        <button type="button"
+                                class="boton-copiar"
+                                data-copiar="978576940">
+
+                            <i class="fa-regular fa-copy"></i>
+                            Copiar número
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PLIN -->
+
+            <div class="metodo">
+
+                <label class="cabecera-metodo">
+
+                    <input type="radio"
+                           name="metodo"
+                           value="Plin">
+
+                    <img class="imagen-drive marca"
+                         data-drive="https://drive.google.com/file/d/1lG7nMSA8u3V1Na9LBtxyYBdMhe1ziAsI/view?usp=sharing"
+                         alt="Plin">
+
+                    <strong>Pago con Plin</strong>
+
+                </label>
+
+                <div class="contenido-metodo" hidden>
+
+                    <div class="datos-pago">
+
+                        <h3>Plin</h3>
+
+                        <div class="qr">
+
+                            <img class="imagen-drive"
+                                 data-drive="https://drive.google.com/file/d/1lG7nMSA8u3V1Na9LBtxyYBdMhe1ziAsI/view?usp=sharing"
+                                 alt="QR original de Plin">
+
+                        </div>
+
+                        <p>Número del propietario</p>
+
+                        <strong class="numero">
+                            978 576 940
+                        </strong>
+
+                        <p>Manuel Cordova Zuñiga</p>
+
+                        <button type="button"
+                                class="boton-copiar"
+                                data-copiar="978576940">
+
+                            <i class="fa-regular fa-copy"></i>
+                            Copiar número
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- BCP -->
+
+            <div class="metodo">
+
+                <label class="cabecera-metodo">
+
+                    <input type="radio"
+                           name="metodo"
+                           value="BCP">
+
+                    <img class="imagen-drive marca"
+                         data-drive="https://drive.google.com/file/d/1_q1Rzq7iCydTm_p8pOlRyvWv-6MhudPW/view?usp=sharing"
+                         alt="BCP">
+
+                    <strong>Transferencia BCP</strong>
+
+                </label>
+
+                <div class="contenido-metodo" hidden>
+
+                    <div class="datos-pago">
+
+                        <h3>Banco de Crédito del Perú</h3>
+
+                        <p>Número de cuenta BCP</p>
+
+                        <strong class="numero">
+                            41595125513074
+                        </strong>
+
+                        <p>
+                            Titular: Manuel Alberto Cordova Zuñiga
+                        </p>
+
+                        <button type="button"
+                                class="boton-copiar"
+                                data-copiar="41595125513074">
+
+                            <i class="fa-regular fa-copy"></i>
+                            Copiar cuenta
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- BBVA -->
+
+            <div class="metodo">
+
+                <label class="cabecera-metodo">
+
+                    <input type="radio"
+                           name="metodo"
+                           value="BBVA">
+
+                    <img class="imagen-drive marca"
+                         data-drive="https://drive.google.com/file/d/1lnTgoVNYOfcv-LczCCqBaTh8R2JMOemZ/view?usp=sharing"
+                         alt="BBVA">
+
+                    <strong>Transferencia BBVA</strong>
+
+                </label>
+
+                <div class="contenido-metodo" hidden>
+
+                    <div class="datos-pago">
+
+                        <h3>Banco BBVA</h3>
+
+                        <p>Número de cuenta</p>
+
+                        <strong class="numero">
+                            XXXX-XXXX-XXXXXXXX
+                        </strong>
+
+                        <p>Cuenta pendiente de confirmar.</p>
+
+                        <p>Disponible para demostración académica.</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- MONTO -->
+
+            <div class="monto-pago">
+
+                <span>Monto del pedido</span>
+
+                <strong id="montoPago">S/ 0.00</strong>
+
+            </div>
+
+            <!-- COMPROBANTE -->
+
+            <div class="panel-comprobante">
+
+                <h3>
+
+                    <i class="fa-solid fa-file-image"></i>
+                    Comprobante de pago
+
+                </h3>
+
+                <p id="textoComprobante">
+                    Adjunta tu comprobante de Yape.
+                </p>
+
+                <label for="comprobante" class="subir-archivo">
+
+                    <i class="fa-solid fa-cloud-arrow-up"></i>
+
+                    <strong>Subir comprobante</strong>
+
+                    <span>
+                        JPG, JPEG o PNG - Máximo 5 MB
+                    </span>
+
+                </label>
+
+                <input type="file"
+                       id="comprobante"
+                       accept="image/jpeg,image/png"
+                       hidden>
+
+                <p id="nombreComprobante"></p>
+
+                <img id="vistaComprobante"
+                     alt="Comprobante adjunto"
+                     hidden>
+
+                <button type="button"
+                        id="eliminarComprobante"
+                        class="boton-eliminar"
+                        hidden>
+
+                    <i class="fa-solid fa-trash"></i>
+                    Eliminar comprobante
+
+                </button>
+
+            </div>
+
+            <!-- ENTREGA -->
+
+            <div class="panel-comprobante">
+
+                <h3>
+
+                    <i class="fa-solid fa-truck"></i>
+                    Modalidad de entrega
+
+                </h3>
+
+                <label class="opcion-entrega">
+
+                    <input type="radio"
+                           name="entrega"
+                           value="tienda"
+                           checked>
+
+                    <i class="fa-solid fa-store"></i>
+
+                    Recojo en tienda
+
+                </label>
+
+                <label class="opcion-entrega">
+
+                    <input type="radio"
+                           name="entrega"
+                           value="encomienda">
+
+                    <i class="fa-solid fa-truck-fast"></i>
+
+                    Envío por encomienda
+
+                </label>
+
+                <div id="datosEncomienda" hidden>
+
+                    <label for="ciudadDestino">
+                        Ciudad o distrito de destino
+                    </label>
+
+                    <input type="text"
+                           id="ciudadDestino"
+                           maxlength="120"
+                           placeholder="Ingrese su ciudad o distrito">
+
+                    <label for="telefonoDestino">
+                        Número de contacto
+                    </label>
+
+                    <input type="tel"
+                           id="telefonoDestino"
+                           maxlength="9"
+                           placeholder="Ingrese su celular">
+
+                    <p class="nota">
+                        El costo de encomienda se coordinará
+                        posteriormente con la empresa.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <button type="button"
+                    id="confirmarPago"
+                    class="boton-confirmar"
+                    disabled>
+
+                <i class="fa-solid fa-receipt"></i>
+                Generar constancia de compra
+
+            </button>
+
+            <p id="mensajePago" role="status"></p>
+
+            <a href="carrito.html" class="volver">
+
+                <i class="fa-solid fa-arrow-left"></i>
+                Volver al carrito
+
+            </a>
+
+        </section>
+
+        <!-- RESUMEN DEL PEDIDO -->
+
+        <aside class="resumen">
+
+            <h2>Resumen del Pedido</h2>
+
+            <div id="listaPedido"></div>
+
+            <div class="fila">
+
+                <span>Subtotal</span>
+
+                <strong id="subtotal">S/ 0.00</strong>
+
+            </div>
+
+            <div class="fila">
+
+                <span>Entrega</span>
+
+                <strong id="costoEnvio">
+                    Recojo en tienda
+                </strong>
+
+            </div>
+
+            <hr>
+
+            <div class="fila total">
+
+                <strong>Total del pedido</strong>
+
+                <strong id="totalPagar">S/ 0.00</strong>
+
+            </div>
+
+        </aside>
+
+    </div>
+
+</main>
+
+<!-- CONSTANCIA DE COMPRA -->
+
+<section id="pantallaBoleta" hidden>
+
+    <div class="boleta" id="boletaCompra">
+
+        <div class="cabecera-boleta">
+
+            <img id="logoBoleta"
+                 alt="La Buena Tierra"
+                 hidden>
+
+            <h2>CORPORACIÓN AGRÍCOLA</h2>
+
+            <h1>LA BUENA TIERRA</h1>
+
+            <h3>CONSTANCIA DE COMPRA</h3>
+
+            <p>Documento de demostración académica</p>
+
+            <strong id="numeroBoleta"></strong>
+
+        </div>
+
+        <hr>
+
+        <div class="datos-boleta">
+
+            <p>
+                <strong>Fecha:</strong>
+                <span id="fechaBoleta"></span>
+            </p>
+
+            <p>
+                <strong>Método de pago:</strong>
+                <span id="metodoBoleta"></span>
+            </p>
+
+            <p>
+                <strong>Modalidad de entrega:</strong>
+                <span id="entregaBoleta"></span>
+            </p>
+
+            <p>
+                <strong>Estado:</strong>
+                Pendiente de verificación
+            </p>
+
+            <p id="destinoBoleta" hidden></p>
+
+            <p id="contactoBoleta" hidden></p>
+
+        </div>
+
+        <div class="tabla-contenedor">
+
+            <table class="tabla-boleta">
+
+                <thead>
+
+                    <tr>
+
+                        <th>Producto</th>
+
+                        <th>Cant.</th>
+
+                        <th>Precio</th>
+
+                        <th>Importe</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="productosBoleta"></tbody>
+
+            </table>
+
+        </div>
+
+        <div class="total-boleta">
+
+            <strong>TOTAL</strong>
+
+            <strong id="totalBoleta">S/ 0.00</strong>
+
+        </div>
+
+        <div class="comprobante-boleta">
+
+            <h4>Comprobante adjunto</h4>
+
+            <p id="archivoBoleta"></p>
+
+            <img id="imagenBoleta"
+                 alt="Comprobante de pago adjunto">
+
+        </div>
+
+        <div class="mensaje-final">
+
+            <i class="fa-solid fa-circle-check"></i>
+
+            <h2>¡Gracias por su compra!</h2>
+
+            <p id="mensajeEntrega"></p>
+
+            <strong>
+                No deseche ni elimine su constancia de compra.
+            </strong>
+
+        </div>
+
+        <p class="nota-boleta">
+
+            Documento de demostración. No acredita un pago
+            verificado ni constituye una boleta electrónica SUNAT.
+
+        </p>
+
+    </div>
+
+    <div class="acciones-boleta">
+
+        <button type="button"
+                id="imprimirBoleta"
+                class="boton-confirmar">
+
+            <i class="fa-solid fa-print"></i>
+            Imprimir / Guardar PDF
+
+        </button>
+
+        <a href="catalogo.html" class="boton-regresar">
+
+            <i class="fa-solid fa-cart-shopping"></i>
+            Seguir comprando
+
+        </a>
+
+    </div>
+
+</section>
+
+<footer>
+
+    Corporación Agrícola La Buena Tierra
+
+</footer>
+
+<script src="imagenes-drive.js"></script>
+
+<script src="metodo-pago.js"></script>
+
+</body>
+</html>

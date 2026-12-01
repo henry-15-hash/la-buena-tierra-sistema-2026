@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acceso de clientes | La Buena Tierra</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="acceso.css">
+  <script src="auth.js" defer></script>
+</head>
+<body>
+
+  <main class="pagina-acceso">
+
+    <a class="volver" href="index.html">
+      ← Volver al inicio
+    </a>
+
+    <div class="identidad">
+      <div class="icono-planta">🌱</div>
+      <h1>La Buena Tierra</h1>
+      <p>Productos para el sector agrícola</p>
+    </div>
+
+    <section class="tarjeta-acceso">
+
+      <!-- LOGIN -->
+      <div id="pantallaLogin">
+        <h2>Iniciar sesión</h2>
+        <p class="subtitulo">
+          Ingresa a tu cuenta para conocer nuestros productos.
+        </p>
+
+        <form id="formLogin">
+
+          <label for="loginCorreo">Correo Gmail</label>
+          <input id="loginCorreo" type="email"
+                 placeholder="ejemplo@gmail.com"
+                 autocomplete="email" required>
+
+          <label for="loginPassword">Contraseña</label>
+          <input id="loginPassword" type="password"
+                 placeholder="Ingresa tu contraseña"
+                 autocomplete="current-password" required>
+
+          <button type="submit" id="botonLogin">
+            Iniciar sesión →
+          </button>
+
+        </form>
+
+        <p class="cambiar-pantalla">
+          ¿No tienes una cuenta?
+          <button type="button" id="mostrarRegistro">
+            Regístrate
+          </button>
+        </p>
+      </div>
+
+      <!-- REGISTRO -->
+      <div id="pantallaRegistro" hidden>
+        <h2>Crear una cuenta</h2>
+        <p class="subtitulo">
+          Regístrate para acceder a nuestro catálogo agrícola.
+        </p>
+
+        <form id="formRegistro">
+
+          <label for="nombres">Nombres completos</label>
+          <input id="nombres" type="text"
+                 placeholder="Ingresa tus nombres completos"
+                 autocomplete="given-name" maxlength="120" required>
+
+          <label for="apellidos">Apellidos completos</label>
+          <input id="apellidos" type="text"
+                 placeholder="Ingresa tus apellidos completos"
+                 autocomplete="family-name" maxlength="120" required>
+
+          <label for="correo">Correo Gmail</label>
+          <input id="correo" type="email"
+                 placeholder="ejemplo@gmail.com"
+                 autocomplete="email" maxlength="254" required>
+
+          <label for="telefono">Teléfono (opcional)</label>
+          <input id="telefono" type="tel"
+                 placeholder="Número de contacto"
+                 autocomplete="tel" maxlength="25">
+
+          <label for="password">Contraseña</label>
+          <input id="password" type="password"
+                 placeholder="Mínimo 8 caracteres"
+                 autocomplete="new-password" minlength="8" required>
+
+          <label for="confirmarPassword">Confirmar contraseña</label>
+          <input id="confirmarPassword" type="password"
+                 placeholder="Repite tu contraseña"
+                 autocomplete="new-password" required>
+
+          <button type="submit" id="botonRegistro">
+            Registrarse →
+          </button>
+
+        </form>
+
+        <p class="cambiar-pantalla">
+          ¿Ya tienes una cuenta?
+          <button type="button" id="mostrarLogin">
+            Inicia sesión
+          </button>
+        </p>
+      </div>
+
+      <p id="mensajeSistema" role="status"
+         aria-live="polite" hidden></p>
+
+    </section>
+
+  </main>
+
+</body>
+</html>

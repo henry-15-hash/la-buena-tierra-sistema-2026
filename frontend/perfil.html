@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mi perfil | La Buena Tierra</title>
+
+    <link rel="stylesheet" href="perfil.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+<header class="encabezado">
+
+    <div class="menu">
+
+        <a href="index.html" class="logo">
+            <img class="imagen-drive"
+                 data-drive="https://drive.google.com/file/d/1Kgxe47cS3bR8uiMOQs2XM74xiKuEQ6jX/view?usp=sharing"
+                 alt="La Buena Tierra">
+        </a>
+
+        <nav>
+
+            <a href="index.html">Inicio</a>
+
+            <a href="promociones.html">Promociones</a>
+
+            <a href="consultas.html">Consultas</a>
+
+            <a href="catalogo.html" class="boton-verde">
+                Ver productos
+            </a>
+
+            <a href="carrito.html" class="carrito">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span id="contadorCarrito">0</span>
+            </a>
+
+            <a href="perfil.html" class="perfil-activo">
+                <i class="fa-regular fa-user"></i>
+            </a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+<main class="contenedor">
+
+    <section class="titulo">
+
+        <h1>Mi cuenta</h1>
+
+        <p>Administra tu perfil y tus datos personales.</p>
+
+    </section>
+
+    <section class="tarjeta-perfil">
+
+        <div class="cabecera-perfil">
+
+            <div class="avatar">
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+            <h2 id="nombreCompleto">Cargando perfil...</h2>
+
+            <span class="tipo-cliente" id="tipoCuenta">
+                Cliente registrado
+            </span>
+
+        </div>
+
+        <div class="separador"></div>
+
+        <h3>Información personal</h3>
+
+        <div class="datos-perfil">
+
+            <div class="dato">
+
+                <div class="icono">
+                    <i class="fa-regular fa-user"></i>
+                </div>
+
+                <div>
+                    <span>Nombres</span>
+                    <strong id="perfilNombres">---</strong>
+                </div>
+
+            </div>
+
+            <div class="dato">
+
+                <div class="icono">
+                    <i class="fa-regular fa-id-card"></i>
+                </div>
+
+                <div>
+                    <span>Apellidos</span>
+                    <strong id="perfilApellidos">---</strong>
+                </div>
+
+            </div>
+
+            <div class="dato">
+
+                <div class="icono">
+                    <i class="fa-regular fa-envelope"></i>
+                </div>
+
+                <div>
+                    <span>Correo electrónico</span>
+                    <strong id="perfilCorreo">---</strong>
+                </div>
+
+            </div>
+
+            <div class="dato">
+
+                <div class="icono">
+                    <i class="fa-solid fa-phone"></i>
+                </div>
+
+                <div>
+                    <span>Teléfono</span>
+                    <strong id="perfilTelefono">---</strong>
+                </div>
+
+            </div>
+
+            <div class="dato">
+
+                <div class="icono">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+
+                <div>
+                    <span>Tipo de cuenta</span>
+                    <strong id="perfilRol">---</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+        <p id="mensajePerfil" role="status"></p>
+
+        <div class="acciones">
+
+            <a href="catalogo.html" class="seguir-comprando">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                Seguir comprando
+
+            </a>
+
+            <button id="cerrarSesion" class="cerrar-sesion">
+
+                <i class="fa-solid fa-right-from-bracket"></i>
+
+                Cerrar sesión
+
+            </button>
+
+        </div>
+
+        <p class="seguridad">
+
+            <i class="fa-solid fa-lock"></i>
+
+            Tu información personal está protegida.
+
+        </p>
+
+    </section>
+
+</main>
+
+<footer>
+
+    <strong>Corporación Agrícola La Buena Tierra</strong>
+
+    <p>Todos los derechos reservados.</p>
+
+</footer>
+
+<script src="imagenes-drive.js"></script>
+<script src="perfil.js"></script>
+
+</body>
+</html>
