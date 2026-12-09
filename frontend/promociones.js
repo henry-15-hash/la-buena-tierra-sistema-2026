@@ -1,7 +1,7 @@
 
 /* LA BUENA TIERRA - PROMOCIONES */
 
-const API = "http://localhost:8080/api";
+const API = "https://backend-la-buena-tierra.onrender.com/api";
 
 const CLAVE_CARRITO = "carritoLBT";
 

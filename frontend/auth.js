@@ -1,7 +1,7 @@
 
 /* LA BUENA TIERRA - AUTENTICACION */
 
-const API = "http://localhost:8080/api";
+const API = "https://backend-la-buena-tierra.onrender.com/api";
 
 const login = document.getElementById("pantallaLogin");
 const registro = document.getElementById("pantallaRegistro");

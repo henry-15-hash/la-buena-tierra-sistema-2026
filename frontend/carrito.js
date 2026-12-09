@@ -3,7 +3,7 @@
    LA BUENA TIERRA - CARRITO DE COMPRAS
 ========================================== */
 
-const API_CARRITO = "http://localhost:8080/api";
+const API_CARRITO = "https://backend-la-buena-tierra.onrender.com/api";
 
 document.addEventListener("DOMContentLoaded", async () => {
 

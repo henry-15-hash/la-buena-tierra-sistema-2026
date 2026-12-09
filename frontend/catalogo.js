@@ -5,7 +5,7 @@
    CONEXION NEON + IMAGENES GOOGLE DRIVE
 ========================================== */
 
-const API_CATALOGO = "http://localhost:8080/api";
+const API_CATALOGO = "https://backend-la-buena-tierra.onrender.com/api";
 
 document.addEventListener("DOMContentLoaded", async () => {
 

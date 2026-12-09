@@ -2,7 +2,7 @@
 
 document.addEventListener("DOMContentLoaded", () => {
 
-    const API = "http://localhost:8080/api";
+    const API = "https://backend-la-buena-tierra.onrender.com/api";
 
     const PAGINA_LOGIN = "acceso.html";
 
